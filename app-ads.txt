@@ -14,6 +14,8 @@ bidmachine.io,466,DIRECT
 
 google.com, pub-5851292782907536, DIRECT, f08c47fec0942fa0
 
+google.com, pub-4708268136850355, DIRECT, f08c47fec0942fa0
+
 #Add other networks if applicable
 
 #Resellers
